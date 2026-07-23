@@ -1,0 +1,12 @@
+import React from "react";
+import Svg, { Path } from "react-native-svg";
+
+const DropDownRC = ({ color = "black", size = 21 }) => (
+    <Svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <Path d="M9 11.25L5.25 7.5H12.75L9 11.25Z" fill="white" />
+    </Svg>
+
+
+);
+
+export default DropDownRC;
